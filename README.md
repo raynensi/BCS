@@ -1,10 +1,9 @@
-# BCS⚡ Smart City Energy Analytics Dashboard
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/10da1e0c-bcc6-46a4-9419-e185e65ecc5e" /># BCS⚡ Smart City Energy Analytics Dashboard
 A Power BI project for exploring smart-meter consumption, peak usage, power outages, meter health, and estimated billing revenue.
 Dataset: SmartCityEnergy.csv · 500 rows · 9 columns · Reading period: 2025
 
 📸 Dashboard Screenshot
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d0f5defe-4b40-44a7-9737-c9c9dea9e8b6" />
-
 
 🎯 Project Objectives
 - Monitor total and average electricity consumption.
