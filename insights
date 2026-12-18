@@ -1,0 +1,25 @@
+Insight 1: Energy consumption by zone
+Total energy consumption across five city zones.
+Finding: North has the highest total energy 
+consumption, while East has the lowest.
+
+
+Insight 2: Energy by consumer type
+Total energy consumed by customer category.
+Finding: Industrial consumers account for the highest energy consumption, despite having only 40 meters.
+
+
+Insight 3: Meter status
+- Active meters: 468 (93.6%)
+- Faulty meters: 32 (6.4%)
+Finding: Most meters are functioning, but faulty meters should be monitored.
+
+
+Insight 4: Monthly consumption
+- Highest consumption month: June (5,875.07 kWh).
+- Lowest consumption month: November (1,567.02 kWh).
+
+
+Insight 5: Outages
+- Highest outage zone: Central (1,480 minutes).
+- Lowest outage zone: West (860 minutes).
